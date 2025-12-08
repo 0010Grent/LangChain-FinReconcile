@@ -1,0 +1,13 @@
+{
+  "include": [
+    "src",
+    "memoryos-pypi",
+    "src/**/*",
+    "memoryos-pypi/**/*"
+  ],
+  "extraPaths": [
+    "memoryos-pypi",
+    "src",
+    "src/memoryos_modules"
+  ]
+}

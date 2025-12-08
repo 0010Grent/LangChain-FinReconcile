@@ -1,0 +1,501 @@
+{
+  "entities": {
+    "ent_b1d40326": {
+      "id": "ent_b1d40326",
+      "name": "高阳",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 170,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_7fca2a15": {
+      "id": "ent_7fca2a15",
+      "name": "机构",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 196,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_e168571e": {
+      "id": "ent_e168571e",
+      "name": "许可",
+      "type": "PERSON",
+      "properties": {
+        "position": 210,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_de33e9a2": {
+      "id": "ent_de33e9a2",
+      "name": "总账",
+      "type": "FINANCIAL_CONCEPT",
+      "properties": {
+        "position": 377,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_47fa3315": {
+      "id": "ent_47fa3315",
+      "name": "入口",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 475,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_38691d9c": {
+      "id": "ent_38691d9c",
+      "name": "维度",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 1292,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_318dc8d7": {
+      "id": "ent_318dc8d7",
+      "name": "会计分录",
+      "type": "FINANCIAL_CONCEPT",
+      "properties": {
+        "position": 1551,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_3ef83417": {
+      "id": "ent_3ef83417",
+      "name": "银行",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 2372,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_c59e26e4": {
+      "id": "ent_c59e26e4",
+      "name": "长度",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 2772,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_e22665d8": {
+      "id": "ent_e22665d8",
+      "name": "新旧",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 5249,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_0d5f3ef4": {
+      "id": "ent_0d5f3ef4",
+      "name": "小微",
+      "type": "PERSON",
+      "properties": {
+        "position": 6860,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_096395fe": {
+      "id": "ent_096395fe",
+      "name": "日志",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 10658,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_f95d3c76": {
+      "id": "ent_f95d3c76",
+      "name": "企业",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 21352,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_66acb02d": {
+      "id": "ent_66acb02d",
+      "name": "红冲",
+      "type": "PERSON",
+      "properties": {
+        "position": 22457,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_8791a2c0": {
+      "id": "ent_8791a2c0",
+      "name": "和红冲",
+      "type": "PERSON",
+      "properties": {
+        "position": 22487,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_160cabe0": {
+      "id": "ent_160cabe0",
+      "name": "关联",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 36321,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_e8aebf21": {
+      "id": "ent_e8aebf21",
+      "name": "红蓝",
+      "type": "PERSON",
+      "properties": {
+        "position": 36630,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_9eb864b3": {
+      "id": "ent_9eb864b3",
+      "name": "10000元",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 21384,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_5906f2d0": {
+      "id": "ent_5906f2d0",
+      "name": "566.04元",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 21410,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_04f7c822": {
+      "id": "ent_04f7c822",
+      "name": "2016-05-25",
+      "type": "TIME",
+      "properties": {
+        "position": 56,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_906f505c": {
+      "id": "ent_906f505c",
+      "name": "借贷记账法",
+      "type": "FINANCIAL_CONCEPT",
+      "properties": {
+        "position": 12000,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_cd3cc883": {
+      "id": "ent_cd3cc883",
+      "name": "账务处理",
+      "type": "FINANCIAL_CONCEPT",
+      "properties": {
+        "position": 888,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_135b635a": {
+      "id": "ent_135b635a",
+      "name": "苏州",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 8,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_45cb8db9": {
+      "id": "ent_45cb8db9",
+      "name": "康国",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 17,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_fd4caaa1": {
+      "id": "ent_fd4caaa1",
+      "name": "中华人民共和国",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 0,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_9f3c3cc8": {
+      "id": "ent_9f3c3cc8",
+      "name": "组织",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 401,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_2c6a37af": {
+      "id": "ent_2c6a37af",
+      "name": "宣传品",
+      "type": "PERSON",
+      "properties": {
+        "position": 2052,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_0d393c82": {
+      "id": "ent_0d393c82",
+      "name": "中国",
+      "type": "ORGANIZATION",
+      "properties": {
+        "position": 169,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_37ebe318": {
+      "id": "ent_37ebe318",
+      "name": "1元",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 343,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_a1ffe793": {
+      "id": "ent_a1ffe793",
+      "name": "1万",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3314,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_e2bfa576": {
+      "id": "ent_e2bfa576",
+      "name": "10万",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3319,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_dfe352c2": {
+      "id": "ent_dfe352c2",
+      "name": "2万",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3590,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_a029e9e6": {
+      "id": "ent_a029e9e6",
+      "name": "20万",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3595,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_467a79ec": {
+      "id": "ent_467a79ec",
+      "name": "1000元",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3668,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_7cb41c0e": {
+      "id": "ent_7cb41c0e",
+      "name": "5000元",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3675,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_f40d9de2": {
+      "id": "ent_f40d9de2",
+      "name": "5万",
+      "type": "AMOUNT",
+      "properties": {
+        "position": 3860,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_59dfb44b": {
+      "id": "ent_59dfb44b",
+      "name": "2000年2月3日",
+      "type": "TIME",
+      "properties": {
+        "position": 16,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_f4b85ecf": {
+      "id": "ent_f4b85ecf",
+      "name": "2014年7月29日",
+      "type": "TIME",
+      "properties": {
+        "position": 46,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_68d7fd75": {
+      "id": "ent_68d7fd75",
+      "name": "2018年3月19日",
+      "type": "TIME",
+      "properties": {
+        "position": 82,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_be934c04": {
+      "id": "ent_be934c04",
+      "name": "2000年5月1日",
+      "type": "TIME",
+      "properties": {
+        "position": 4229,
+        "source_doc": 0
+      },
+      "relations": []
+    },
+    "ent_b4ced19b": {
+      "id": "ent_b4ced19b",
+      "name": "修正",
+      "type": "PERSON",
+      "properties": {
+        "position": 21,
+        "source_doc": 0
+      },
+      "relations": []
+    }
+  },
+  "relations": {},
+  "entity_index": {
+    "高阳": "ent_b1d40326",
+    "机构": "ent_7fca2a15",
+    "许可": "ent_e168571e",
+    "总账": "ent_de33e9a2",
+    "入口": "ent_47fa3315",
+    "维度": "ent_38691d9c",
+    "会计分录": "ent_318dc8d7",
+    "银行": "ent_3ef83417",
+    "长度": "ent_c59e26e4",
+    "新旧": "ent_e22665d8",
+    "小微": "ent_0d5f3ef4",
+    "日志": "ent_096395fe",
+    "企业": "ent_f95d3c76",
+    "红冲": "ent_66acb02d",
+    "和红冲": "ent_8791a2c0",
+    "关联": "ent_160cabe0",
+    "红蓝": "ent_e8aebf21",
+    "10000元": "ent_9eb864b3",
+    "566.04元": "ent_5906f2d0",
+    "2016-05-25": "ent_04f7c822",
+    "借贷记账法": "ent_906f505c",
+    "账务处理": "ent_cd3cc883",
+    "苏州": "ent_135b635a",
+    "康国": "ent_45cb8db9",
+    "中华人民共和国": "ent_fd4caaa1",
+    "组织": "ent_9f3c3cc8",
+    "宣传品": "ent_2c6a37af",
+    "中国": "ent_0d393c82",
+    "1元": "ent_37ebe318",
+    "1万": "ent_a1ffe793",
+    "10万": "ent_e2bfa576",
+    "2万": "ent_dfe352c2",
+    "20万": "ent_a029e9e6",
+    "1000元": "ent_467a79ec",
+    "5000元": "ent_7cb41c0e",
+    "5万": "ent_f40d9de2",
+    "2000年2月3日": "ent_59dfb44b",
+    "2014年7月29日": "ent_f4b85ecf",
+    "2018年3月19日": "ent_68d7fd75",
+    "2000年5月1日": "ent_be934c04",
+    "修正": "ent_b4ced19b"
+  },
+  "adjacency": {
+    "ent_b1d40326": [],
+    "ent_7fca2a15": [],
+    "ent_e168571e": [],
+    "ent_de33e9a2": [],
+    "ent_47fa3315": [],
+    "ent_38691d9c": [],
+    "ent_318dc8d7": [],
+    "ent_3ef83417": [],
+    "ent_c59e26e4": [],
+    "ent_e22665d8": [],
+    "ent_0d5f3ef4": [],
+    "ent_096395fe": [],
+    "ent_f95d3c76": [],
+    "ent_66acb02d": [],
+    "ent_8791a2c0": [],
+    "ent_160cabe0": [],
+    "ent_e8aebf21": [],
+    "ent_9eb864b3": [],
+    "ent_5906f2d0": [],
+    "ent_04f7c822": [],
+    "ent_906f505c": [],
+    "ent_cd3cc883": [],
+    "ent_135b635a": [],
+    "ent_45cb8db9": [],
+    "ent_fd4caaa1": [],
+    "ent_9f3c3cc8": [],
+    "ent_2c6a37af": [],
+    "ent_0d393c82": [],
+    "ent_37ebe318": [],
+    "ent_a1ffe793": [],
+    "ent_e2bfa576": [],
+    "ent_dfe352c2": [],
+    "ent_a029e9e6": [],
+    "ent_467a79ec": [],
+    "ent_7cb41c0e": [],
+    "ent_f40d9de2": [],
+    "ent_59dfb44b": [],
+    "ent_f4b85ecf": [],
+    "ent_68d7fd75": [],
+    "ent_be934c04": [],
+    "ent_b4ced19b": []
+  }
+}

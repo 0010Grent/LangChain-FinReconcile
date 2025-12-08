@@ -1,0 +1,16 @@
+{
+  "provider": "dashscope",
+  "api_model": "qwen-plus",
+  "api_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "env_keys": {
+    "primary": ["DASHSCOPE_API_KEY", "QIANWEN_API_KEY"],
+    "optional": ["DASHSCOPE_BASE_URL", "QIANWEN_BASE_URL", "DASHSCOPE_MODEL"]
+  },
+  "timeouts_sec": {
+    "financial_analysis": 60,
+    "sql_generation": 30,
+    "default": 20
+  },
+  "retry": {"total": 3, "backoff_factor": 1},
+  "cache": {"enabled": true, "size": 500}
+}
